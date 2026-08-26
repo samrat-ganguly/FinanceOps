@@ -1,0 +1,19 @@
+[project]
+name = "financeops"
+version = "0.1.0"
+description = "Multi-agent financial research assistant for hedge-fund analysts. Grounded answers over SEC
+filings + live news, with structural guarantees against hallucination."
+readme = "README.md"
+authors = [
+    { name = "SamKing" },
+    { name = "Grogu22" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+financeops = "financeops:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
