@@ -1,15 +1,18 @@
 [project]
 name = "financeops"
 version = "0.1.0"
-description = "Multi-agent financial research assistant for hedge-fund analysts. Grounded answers over SEC
-filings + live news, with structural guarantees against hallucination."
+description = "Multi-agent financial research assistant for hedge-fund analysts. Grounded answers over SEC filings + live news, with structural guarantees against hallucination."
 readme = "README.md"
 authors = [
     { name = "SamKing" },
     { name = "Grogu22" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "langchain-deepseek>=1.1.0",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.3",
+]
 
 [project.scripts]
 financeops = "financeops:main"
